@@ -1,4 +1,5 @@
 ## 树的遍历 Tree Traversals
+
 Unlike linear data structures (Array, Linked List, Queues, Stacks, etc) which have only one logical way to traverse them, trees can be traversed in different ways. Following are the generally used ways for traversing trees.
 
 > Depth First Traversals:
@@ -33,3 +34,5 @@ Preorder traversal is used to _create a copy of the tree_. Preorder traversal is
 Postorder traversal is used to _delete the tree_. Please see the code for deletion of tree for details. Postorder traversal is also useful to _get the postfix expression of an expression tree_. Please see [Reverse Polish notation](http://en.wikipedia.org/wiki/Reverse_Polish_notation) to for the usage of postfix expression.
 
 ## 图的遍历 Graph Traversal
+
+Depth First Traversal (or Search) for a graph is similar to Depth First Traversal of a tree. The only catch here is, unlike trees, graphs may contain cycles, so we may come to the same node again. To avoid processing a node more than once, we use a boolean visited array.
